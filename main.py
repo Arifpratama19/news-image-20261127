@@ -365,95 +365,65 @@ LEAD = {
 # (region, headline, body) - 30 stories, 9 regions
 GRID = [
     ("EUROPE", "KYIV HIT IN OVERNIGHT STRIKES",
-     "Russian missiles and over 100 drones struck homes in Kyiv and "
-     "Kharkiv overnight. At least three people were killed."),
+     "Missiles hit homes in Kyiv and Kharkiv. Three killed."),
     ("MIDDLE EAST", "DRONE KILLS 2 ITALIANS",
-     "A drone attack on a Kuwaiti air-defence site killed two Italian "
-     "defence technicians. Italy and Kuwait blame Iran; Tehran denies it."),
+     "A drone hit a Kuwaiti air-defence site, killing two Italian technicians."),
     ("MIDDLE EAST", "GAZA STRIKES KILL NINE",
-     "Israeli strikes in Gaza killed nine Palestinians, Gaza officials "
-     "said, as the ceasefire held only in name after weeks of tension."),
+     "Israeli strikes killed nine in Gaza, officials said, as the ceasefire frayed."),
     ("N. AMERICA", "TRUMP: VICTORY AT HAND ON IRAN",
-     "President Trump told troops at Mar-a-Lago that the US has victory "
-     "at hand in the Iran war, and offered Tehran a chance for a deal."),
+     "Trump told troops the US has victory at hand in the Iran war, offering a deal."),
     ("N. AMERICA", "TRUMP PRESSES PUTIN",
-     "Trump said Putin would like to make a deal to end the war, as the "
-     "US delayed a review of its troop presence in Europe."),
+     "Trump said Putin wants a deal to end the war, as the US delayed a troop review."),
     ("N. AMERICA", "THANKSGIVING STORM CUTS POWER",
-     "A fierce storm battered the eastern US, leaving more than 724,000 "
-     "homes without power and shutting major bridges for Thanksgiving."),
+     "A storm cut power to 724,000 homes and shut major bridges."),
     ("N. AMERICA", "MACY'S PARADE PUT OFF A DAY",
-     "New York postponed the 100th Macy's Thanksgiving Day Parade to "
-     "Saturday as severe weather disrupted holiday travel nationwide."),
+     "New York moved the 100th Macy's parade to Saturday as storms hit travel."),
     ("EAST ASIA", "CHINA FACTORY PROFITS UP",
-     "Profit growth at China's industrial firms accelerated in October, "
-     "Reuters reported, helped by improving manufacturing conditions."),
+     "China's industrial profits grew faster in October, Reuters reported."),
     ("EAST ASIA", "NVIDIA HALTS CHIP SALES",
-     "Nvidia halted sales to four Southeast Asian countries as a new US "
-     "rule tightened licences for advanced AI chips bound for China."),
+     "Nvidia halted sales to four Asian states under a new US chip licence rule."),
     ("EAST ASIA", "KIM: NUKES IRREVERSIBLE",
-     "North Korea's Kim Jong Un declared the country's nuclear armament "
-     "irreversible and accused the US of heightening tensions."),
+     "Kim Jong Un called North Korea's nuclear armament irreversible."),
     ("EAST ASIA", "CHINA LAUNCHES SPY SATELLITES",
-     "China deployed a new set of surveillance satellites into space, "
-     "state media said, the latest step in its growing orbital network."),
+     "China launched new surveillance satellites, state media said."),
     ("EAST ASIA", "JAPAN SEEKS AI DATA DEALS",
-     "Japan is seeking AI data-centre partnerships abroad, Reuters "
-     "reported, as demand for computing power outpaces domestic supply."),
+     "Japan seeks AI data-centre deals abroad as computing demand surges."),
     ("S.E. ASIA", "13 DEAD IN INDONESIA MINE",
-     "At least 13 people died and 13 more were thought trapped after "
-     "heavy rain flooded a gold mine in Indonesia, rescuers said."),
+     "At least 13 died and 13 were trapped as rain flooded an Indonesian gold mine."),
     ("S.E. ASIA", "MAYON ERUPTION FEARS GROW",
-     "The Philippines watched Mount Mayon closely after fresh activity "
-     "raised fears of a larger volcanic eruption in the days ahead."),
+     "The Philippines watched Mount Mayon after fresh activity raised eruption fears."),
     ("S.E. ASIA", "VIETNAM SEEKS US TRADE DEAL",
-     "Vietnam is pursuing a trade agreement with Washington as US "
-     "tariffs threaten its clothing and footwear exports, officials said."),
+     "Vietnam seeks a US trade deal as tariffs threaten its clothing exports."),
     ("S.E. ASIA", "ASEAN HEALTH CHAIR PASSES ON",
-     "Laos handed the ASEAN+3 epidemiology network chairmanship to "
-     "Malaysia at a meeting in Vientiane on disease surveillance."),
+     "Laos passed the ASEAN+3 disease network chair to Malaysia in Vientiane."),
     ("SOUTH ASIA", "INDIA-SRI LANKA DRILLS END",
-     "The 12th India-Sri Lanka joint military exercise, Mitra Shakti, "
-     "culminated at Maduru Oya after two weeks of joint training."),
+     "The 12th India-Sri Lanka Mitra Shakti drills ended at Maduru Oya."),
     ("SOUTH ASIA", "PAKISTAN COURT DELAYS AGAIN",
-     "A Pakistan court delayed for a sixth time its verdict in the "
-     "protest case involving Imran Khan's sister Aleema Khan."),
+     "A court delayed a sixth time its verdict in the case of Imran Khan's sister."),
     ("SOUTH ASIA", "CHOPPERS COLLIDE NEAR EVEREST",
-     "Two helicopters collided while landing near Mount Everest in "
-     "Nepal, killing an Indian tourist and injuring a New Zealander."),
+     "Helicopters collided near Everest; one tourist died."),
     ("AFRICA", "31 KILLED IN CAIRO TANKER FIRE",
-     "At least 31 people were killed and 20 injured when a fuel tanker "
-     "overturned and caught fire on Cairo's Ring Road, engulfing cars."),
+     "Tanker fire on Cairo's Ring Road killed 31 and injured 20."),
     ("AFRICA", "EBOLA CASES PASS 12,000",
-     "The Ebola crisis in DR Congo passed 12,000 cases, and unrest "
-     "forced responders to withdraw from some areas, health teams said."),
+     "Ebola in DR Congo passed 12,000 cases as unrest forced responders out."),
     ("AFRICA", "GUINEA-BISSAU VOTE DELAYED",
-     "Guinea-Bissau delayed its elections until 2028, Reuters reported, "
-     "extending a political transition that has drawn wide criticism."),
+     "Guinea-Bissau delayed elections to 2028, extending a disputed transition."),
     ("AFRICA", "KENYA CULT LEADER CONVICTED",
-     "A Kenyan court convicted a cult leader of terrorism, Reuters "
-     "reported, in a case that shocked the country and the region."),
+     "A Kenyan court convicted a cult leader of terrorism."),
     ("AFRICA", "NIGERIA VIOLENCE TOLL HITS 74",
-     "The death toll from communal violence in Nigeria reached 74, "
-     "Xinhua reported, after attacks destroyed villages in the north."),
+     "Communal violence in Nigeria killed 74, Xinhua reported."),
     ("EUROPE", "UK MIGRATION FALLS TO 77,000",
-     "Britain's net migration fell to 77,000, the lowest in three "
-     "decades, official figures showed, down sharply on recent years."),
+     "Britain's net migration fell to 77,000, the lowest in three decades."),
     ("S. AMERICA", "ARGENTINA BANS BANK FUNDING",
-     "Argentina approved a ban on central bank funding of government "
-     "spending, a landmark step in President Milei's economic overhaul."),
+     "Argentina banned central bank funding of government spending."),
     ("S. AMERICA", "CHILE PLANS 22% BETTING TAX",
-     "Chile proposed a 22 percent tax on online betting as opposition "
-     "lawmakers pushed instead for a full prohibition of the industry."),
+     "Chile proposed a 22 percent tax on online betting, amid prohibition calls."),
     ("S. AMERICA", "ECUADOR VOTES IN LOCAL POLLS",
-     "Ecuadorians voted in local elections brought forward from "
-     "February over El Nino flood fears, choosing mayors nationwide."),
+     "Ecuadorians voted in local polls moved forward over El Nino flood fears."),
     ("OCEANIA", "AUSTRALIA-SOLOMONS TREATY",
-     "Australia and the Solomon Islands signed a sweeping treaty in "
-     "Canberra making Australia its primary defence partner."),
+     "Australia signed a treaty making it the Solomons' main defence partner."),
     ("OCEANIA", "NZ COALITION ONE SEAT SHORT",
-     "New Zealand's ruling coalition fell one seat short of a majority "
-     "in official results, leaving its hold on power finely balanced."),
+     "New Zealand's coalition fell one seat short of a majority, results showed."),
 ]
 
 TICKER = [
